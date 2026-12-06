@@ -39,13 +39,22 @@ When I'm not hunting bugs or pushing a 7.5W Pentium laptop way past its comfort 
 
 ### 01 // Stuff I've Been Building
 
-| Project | What it actually does | Stack |
-| :--- | :--- | :--- |
-| **[cerberoni-oss](https://github.com/imronet/cerberoni-oss)** `FLAGSHIP` | Self-hosted homelab OS & double-entry personal finance engine. Runs with RLS + TOTP AAL2, 11 client-side bank parsers, a bounded AI runtime, and 306 automated tests. | `Next.js 16` · `Postgres 17` · `Cloudflare` · `Python` |
-| **[im.ronet.site](https://github.com/imronet/imronet.github.io)** | Zero-framework personal site in Mythic Signal 02. Features a real-time Web Audio API ASCII oscilloscope, an interactive terminal with hidden commands, and a Cloudflare Worker for live Spotify & audio preview telemetry. | `HTML5` · `CSS3` · `Vanilla JS` · `Cloudflare Workers` |
-| **[TransMiTracker](https://github.com/imronet/TransMiTracker)** | Civic side-project for tracking and inspecting Bogota's public transit data. | `Python` |
-| **[library-organizer](https://github.com/imronet/library-organizer)** | Small deterministic CLI to keep massive local lossless music libraries sorted by year, artist, and release type. | `Python` |
-| **[emergency-hub-vzla](https://github.com/imronet/emergency-hub-vzla)** | Lightweight static hub centralizing verified emergency contacts and aid campaigns. | `HTML` · `CSS` |
+**`CORE // ACTIVE`**
+
+- **[cerberoni-oss](https://github.com/imronet/cerberoni-oss)** `FLAGSHIP` — `Next.js 16` · `Postgres 17` · `Cloudflare` · `Python`  
+  Self-hosted homelab OS & double-entry personal finance engine with RLS + TOTP AAL2, 11 client-side bank parsers, a bounded AI runtime, and 306 automated tests.
+
+- **[wtHAIL](https://github.com/imronet/wtHAIL)** `BOT` — `TypeScript` · `Node.js` · `discord.js` · `Gemini API` · `Docker`  
+  Multi-user Discord bot (*What The Hell Am I Listening To?*) that reads Spotify via Discord Presence and drops AI-filtered artist controversies or stance checks in real time.
+
+- **[im.ronet.site](https://github.com/imronet/imronet.github.io)** `WEB` — `HTML5` · `CSS3` · `Vanilla JS` · `Cloudflare Workers`  
+  Zero-framework personal site in Mythic Signal 02 with a real-time Web Audio ASCII oscilloscope, interactive terminal, and live Spotify telemetry.
+
+**`SIDE-QUESTS // TOOLS`**
+
+- **[TransMiTracker](https://github.com/imronet/TransMiTracker)** — Civic side-project for tracking Bogota's public transit data. `Python`
+- **[library-organizer](https://github.com/imronet/library-organizer)** — Deterministic CLI to keep massive local lossless music libraries sorted by year, artist, and release type. `Python`
+- **[emergency-hub-vzla](https://github.com/imronet/emergency-hub-vzla)** — Lightweight static hub centralizing verified emergency contacts and aid campaigns. `HTML` · `CSS`
 
 ---
 
@@ -76,6 +85,7 @@ Independent electronic music under **Ronet** (`UKG · Raptor House · EDM`). You
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-141414?style=flat-square&logo=nextdotjs&logoColor=EDE9DD)
 ![React](https://img.shields.io/badge/React_19-141414?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-141414?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 ![Supabase](https://img.shields.io/badge/Supabase-141414?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-141414?style=flat-square&logo=cloudflareworkers&logoColor=F38020)
 ![Docker](https://img.shields.io/badge/Docker-141414?style=flat-square&logo=docker&logoColor=2496ED)
