@@ -44,6 +44,9 @@ When I'm not hunting bugs or pushing a 7.5W Pentium laptop way past its comfort 
 - **[cerberoni-oss](https://github.com/imronet/cerberoni-oss)** `FLAGSHIP` — `Next.js 16` · `Postgres 17` · `Cloudflare` · `Python`  
   Self-hosted homelab OS & double-entry personal finance engine with RLS + TOTP AAL2, 11 client-side bank parsers, a bounded AI runtime, and 306 automated tests.
 
+- [**TransMiTracker**](https://github.com/imronet/transmitracker) ![LIVE](https://img.shields.io/badge/LIVE-10B981?style=flat-square&labelColor=141414) — `Next.js` · `TypeScript` · `Postgres 17` · `Docker` · `GTFS-RT` · `Telegram`  
+  3-plane Bogota transit planner & alert engine ([transmi.ronet.site](https://transmi.ronet.site)) with backward scheduling, EWMA/MAD travel-time calibration, Colombian holiday rules (Law 2578/2026), and a Docker worker on the 7.5W Pentium.
+
 - **[wtHAIL](https://github.com/imronet/wtHAIL)** `BOT` — `TypeScript` · `Node.js` · `discord.js` · `Gemini API` · `Docker`  
   Multi-user Discord bot (*What The Hell Am I Listening To?*) that reads Spotify via Discord Presence and drops AI-filtered artist controversies or stance checks in real time.
 
@@ -52,7 +55,6 @@ When I'm not hunting bugs or pushing a 7.5W Pentium laptop way past its comfort 
 
 **`SIDE-QUESTS // TOOLS`**
 
-- **[TransMiTracker](https://github.com/imronet/TransMiTracker)** — Civic side-project for tracking Bogota's public transit data. `Python`
 - **[library-organizer](https://github.com/imronet/library-organizer)** — Deterministic CLI to keep massive local lossless music libraries sorted by year, artist, and release type. `Python`
 - **[emergency-hub-vzla](https://github.com/imronet/emergency-hub-vzla)** — Lightweight static hub centralizing verified emergency contacts and aid campaigns. `HTML` · `CSS`
 
