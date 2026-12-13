@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="248" viewBox="0 0 600 248" fill="#EDE9DD" font-family="monospace" font-size="20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 164" width="840" height="164" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#EDE9DD">
   <title>Subject file — imronet</title>
-  <rect x="1" y="1" width="598" height="246" rx="12" stroke="#262626" stroke-width="2" fill="#0D0D0D"/>
-  <path fill="#FF5A3A" d="M24 19h16v16H24z"/>
-  <text x="54" y="35" font-weight="bold">SUBJECT // FILE</text>
-  <text x="576" y="35" text-anchor="end">@imronet</text>
-  <path stroke="#262626" d="M0 52H600M0 148H600M189 52V148M364 52V148"/>
-  <g fill="#8E8C84">
-    <text x="24" y="84">AGE</text>
-    <text x="210" y="84">PRONOUNS</text>
-    <text x="385" y="84">TYPE</text>
-    <text x="24" y="181">LOOP</text>
-    <text x="24" y="222">FUEL</text>
+  <rect x="0.5" y="0.5" width="839" height="163" rx="8" fill="#0D0D0D" stroke="#262626" stroke-width="1"/>
+  <path stroke="#262626" d="M0 38H840M0 98H840M280 38V98M560 38V98"/>
+  <rect x="28" y="15" width="8" height="8" rx="1" fill="#FF5A3A"/>
+  <text x="44" y="23" font-size="12" font-weight="600" letter-spacing="1.2">SUBJECT // FILE</text>
+  <text x="812" y="23" text-anchor="end" font-size="12" fill="#8E8C84">@imronet</text>
+  <g font-size="11" fill="#8E8C84" letter-spacing="1">
+    <text x="28" y="60">AGE</text>
+    <text x="308" y="60">PRONOUNS</text>
+    <text x="588" y="60">TYPE</text>
   </g>
-  <g font-size="25" font-weight="bold">
-    <text x="24" y="125">28</text>
-    <text x="210" y="125">he/him</text>
-    <text x="385" y="125">ENTP-T</text>
+  <g font-size="18" font-weight="600">
+    <text x="28" y="84">28</text>
+    <text x="308" y="84">he/him</text>
+    <text x="588" y="84">ENTP-T</text>
   </g>
-  <text x="102" y="181">NFS Most Wanted · SimCity · The Sims 3</text>
-  <text x="102" y="222">Skrillex · 24-bit audio · cats</text>
+  <text x="28" y="124" font-size="12" fill="#8E8C84">LOOP</text>
+  <text x="104" y="124" font-size="13">NFS Most Wanted · NFS The Run · SimCity · The Sims 3</text>
+  <text x="28" y="148" font-size="12" fill="#8E8C84">FUEL</text>
+  <text x="104" y="148" font-size="13">Skrillex · 24-bit audio · Cat person · 7.5W Pentium on duty</text>
 </svg>
