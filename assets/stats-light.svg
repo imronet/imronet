@@ -10,14 +10,14 @@
   <text x="28" y="118" font-size="16">TypeScript</text>
   <path stroke="#FF5A3A" stroke-width="8" d="M236 113h520"/>
   <text x="812" y="118" text-anchor="end" font-size="16">4</text>
-  <text x="28" y="146" font-size="16">Python</text>
+  <text x="28" y="146" font-size="16">JavaScript</text>
   <path stroke="#FF5A3A" stroke-width="8" d="M236 141h260"/>
   <text x="812" y="146" text-anchor="end" font-size="16">2</text>
-  <text x="28" y="174" font-size="16">HTML</text>
-  <path stroke="#FF5A3A" stroke-width="8" d="M236 169h130"/>
-  <text x="812" y="174" text-anchor="end" font-size="16">1</text>
-  <text x="28" y="202" font-size="16">JavaScript</text>
+  <text x="28" y="174" font-size="16">Python</text>
+  <path stroke="#FF5A3A" stroke-width="8" d="M236 169h260"/>
+  <text x="812" y="174" text-anchor="end" font-size="16">2</text>
+  <text x="28" y="202" font-size="16">HTML</text>
   <path stroke="#FF5A3A" stroke-width="8" d="M236 197h130"/>
   <text x="812" y="202" text-anchor="end" font-size="16">1</text>
-  <text x="28" y="248" font-size="13" fill="#615F58">UPDATED // 2026-12-13 01:07 UTC</text>
+  <text x="28" y="248" font-size="13" fill="#615F58">UPDATED // 2026-12-13 21:32 UTC</text>
 </svg>
