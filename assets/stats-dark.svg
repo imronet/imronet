@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 286" width="600" height="286" font-family="monospace" font-size="20" fill="#EDE9DD">
+  <title>Public repositories excluding forks, stars and primary languages</title>
+  <rect x="1" y="1" width="598" height="284" rx="12" fill="#0D0D0D" stroke="#262626" stroke-width="2"/>
+  <path stroke="#262626" d="M0 64H600M300 0V64M0 238H600"/>
+  <text x="24" y="40">PUBLIC REPOS</text>
+  <text x="274" y="43" text-anchor="end" font-size="32" font-weight="bold">9</text>
+  <text x="324" y="40">TOTAL STARS</text>
+  <text x="576" y="43" text-anchor="end" font-size="32" font-weight="bold">0</text>
+  <text x="24" y="94" fill="#8E8C84">PRIMARY LANGUAGE // REPO COUNT</text>
+  <text x="24" y="129">TypeScript</text>
+  <path stroke="#FF5A3A" stroke-width="9" d="M240 122h272"/>
+  <text x="576" y="129" text-anchor="end">4</text>
+  <text x="24" y="160">Python</text>
+  <path stroke="#FF5A3A" stroke-width="9" d="M240 153h136"/>
+  <text x="576" y="160" text-anchor="end">2</text>
+  <text x="24" y="191">HTML</text>
+  <path stroke="#FF5A3A" stroke-width="9" d="M240 184h68"/>
+  <text x="576" y="191" text-anchor="end">1</text>
+  <text x="24" y="222">JavaScript</text>
+  <path stroke="#FF5A3A" stroke-width="9" d="M240 215h68"/>
+  <text x="576" y="222" text-anchor="end">1</text>
+  <text x="24" y="269" fill="#8E8C84">UPDATED // 2026-12-13 01:07 UTC</text>
+</svg>

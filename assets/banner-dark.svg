@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="198" viewBox="0 0 600 198" fill="#EDE9DD" font-family="monospace" font-size="20">
+  <title>RONET — Intelligence where needed. Code everywhere else.</title>
+  <rect x="1" y="1" width="598" height="196" rx="12" stroke="#262626" stroke-width="2" fill="#0D0D0D"/>
+  <path fill="#FF5A3A" d="M24 18h9v20h-9zm14 5h9v15h-9zm14 5h9v10h-9z"/>
+  <text x="76" y="36">VE → BOGOTA</text>
+  <text x="576" y="36" text-anchor="end" fill="#8E8C84">UTC-05:00</text>
+  <g transform="translate(24 55)" fill-rule="evenodd">
+    <path d="M0 84V0H84L100 16V48L86 59L104 84H72L55 60H26V84ZM26 21V39H74V21Z"/>
+    <path d="M112 16L128 0H198L214 16V68L198 84H128L112 68ZM139 22V62H187V22Z"/>
+    <path d="M226 84V0H253L302 47V0H328V84H302L252 37V84Z"/>
+    <path d="M340 0H436V21H367V32H424V52H367V63H436V84H340Z"/>
+    <path fill="#FF5A3A" d="M446 0H552V22H513V84H485V22H446Z"/>
+  </g>
+  <path stroke="#262626" d="M24 155H576"/>
+  <text x="300" y="182" text-anchor="middle" font-size="19" textLength="552" lengthAdjust="spacingAndGlyphs">Intelligence where needed. Code everywhere else.</text>
+</svg>
