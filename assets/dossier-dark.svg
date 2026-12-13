@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="248" viewBox="0 0 600 248" fill="#EDE9DD" font-family="monospace" font-size="20">
+  <title>Subject file — imronet</title>
+  <rect x="1" y="1" width="598" height="246" rx="12" stroke="#262626" stroke-width="2" fill="#0D0D0D"/>
+  <path fill="#FF5A3A" d="M24 19h16v16H24z"/>
+  <text x="54" y="35" font-weight="bold">SUBJECT // FILE</text>
+  <text x="576" y="35" text-anchor="end">@imronet</text>
+  <path stroke="#262626" d="M0 52H600M0 148H600M189 52V148M364 52V148"/>
+  <g fill="#8E8C84">
+    <text x="24" y="84">AGE</text>
+    <text x="210" y="84">PRONOUNS</text>
+    <text x="385" y="84">TYPE</text>
+    <text x="24" y="181">LOOP</text>
+    <text x="24" y="222">FUEL</text>
+  </g>
+  <g font-size="25" font-weight="bold">
+    <text x="24" y="125">28</text>
+    <text x="210" y="125">he/him</text>
+    <text x="385" y="125">ENTP-T</text>
+  </g>
+  <text x="102" y="181">NFS Most Wanted · SimCity · The Sims 3</text>
+  <text x="102" y="222">Skrillex · 24-bit audio · cats</text>
+</svg>

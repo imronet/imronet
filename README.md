@@ -1,79 +1,74 @@
-```text
-┌──────────────────────────────────────────────────────────────────┐
-│                                                                  │
-│  ██████╗  ██████╗ ███╗   ██╗███████╗████████╗    VE -> BOGOTA    │
-│  ██╔══██╗██╔═══██╗████╗  ██║██╔════╝╚══██╔══╝    UTC-05:00       │
-│  ██████╔╝██║   ██║██╔██╗ ██║█████╗     ██║       ──────────────  │
-│  ██╔══██╗██║   ██║██║╚██╗██║██╔══╝     ██║       QA & SYSTEMS    │
-│  ██║  ██║╚██████╔╝██║ ╚████║███████╗   ██║       HOMELAB OPS     │
-│  ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝   ╚═╝       AUDIO // 24B    │
-│                                                                  │
-├──────────────────────────────────────────────────────────────────┤
-│  PHILOSOPHY :: Intelligence where needed. Code everywhere else.  │
-└──────────────────────────────────────────────────────────────────┘
-```
-
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="RONET — VE to Bogota, UTC-05:00. Intelligence where needed. Code everywhere else.">
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/LIVE_SIGNAL-im.ronet.site-141414?style=flat-square&labelColor=FF5A3A)](https://im.ronet.site)
-[![CERBERONI](https://img.shields.io/badge/FLAGSHIP-cerberoni--oss-141414?style=flat-square&labelColor=262626)](https://github.com/imronet/cerberoni-oss)
-[![Audio](https://img.shields.io/badge/AUDIO-Ronet-141414?style=flat-square&labelColor=262626)](https://open.spotify.com/artist/3J7IfSD3quvUy2zjpBi4Oo)
-
-</div>
+[![CERBERONI](https://img.shields.io/badge/FLAGSHIP-cerberoni--oss-141414?style=flat-square&labelColor=FF5A3A)](https://github.com/imronet/cerberoni-oss)
+[![Audio](https://img.shields.io/badge/AUDIO-Ronet-141414?style=flat-square&labelColor=FF5A3A)](https://open.spotify.com/artist/3J7IfSD3quvUy2zjpBi4Oo)
 
 Hey! I'm **Ronet** — QA Tester II @ **Electronic Arts**, self-hosted homelab tinkerer, and independent electronic music producer. I build lots of stuff usually for fun, breaking things on purpose and learning how to craft deterministic, modular software along the way.
 
 When I'm not hunting bugs or pushing a 7.5W Pentium laptop way past its comfort zone, I'm producing UKG / Raptor House / EDM tracks, obsessing over lossless audio, hanging out with cats, or firing up my all-time comfort games. If you want the full interactive version — live Spotify telemetry, a Web Audio ASCII oscilloscope, and an off-the-record shell — head over to **[im.ronet.site](https://im.ronet.site)**.
 
-```text
-┌─────────────────── SUBJECT // FILE :: IMRONET ───────────────────┐
-│ AGE :: 28          PRON :: he/him          TYPE :: ENTP-T        │
-│ ORIGIN :: VE->BOG  FUEL :: Skrillex / 24b  ALLY :: Cat person    │
-├──────────────────────────────────────────────────────────────────┤
-│ LOOP :: NFS Most Wanted · NFS The Run · SimCity · The Sims 3     │
-│ NOTE :: 7.5W Pentium on duty · Blacklist #1 · motherlode = 404   │
-└──────────────────────────────────────────────────────────────────┘
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg">
+  <img src="./assets/dossier-light.svg" width="100%" alt="Subject file — @imronet, 28, he/him, ENTP-T. NFS Most Wanted, SimCity, The Sims 3, Skrillex, 24-bit audio and cats.">
+</picture>
 
 ---
 
-### 01 // Stuff I've Been Building
+### 01 // GitHub Activity
 
-**`CORE // ACTIVE`**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img src="./assets/stats-light.svg" width="100%" alt="Public repositories, total stars and top primary languages across my own non-fork repositories">
+</picture>
 
-- **[cerberoni-oss](https://github.com/imronet/cerberoni-oss)** `FLAGSHIP` — `Next.js 16` · `Postgres 17` · `Cloudflare` · `Python`  
+### 02 // Stuff I've Been Building
+
+**[C.A.R.D.S.](https://cards.ronet.site)** · Context-Aware Responsive Design System · [Source](https://github.com/imronet/cards)
+
+I wanted the same card to work in a narrow sidebar and a full dashboard. So I built a CSS-first system that adapts to the space the card gets. Try resizing a card in the [playground](https://cards.ronet.site/#playground) or bring your own JSON. It works with vanilla JS and React 19.
+
+- **[cerberoni-oss](https://github.com/imronet/cerberoni-oss)** `FLAGSHIP` — `Next.js 16` · `Postgres 17` · `Cloudflare` · `Python`\
   Self-hosted homelab OS & double-entry personal finance engine with RLS + TOTP AAL2, 11 client-side bank parsers, a bounded AI runtime, and 306 automated tests.
 
-- [**TransMiTracker**](https://github.com/imronet/transmitracker) ![LIVE](https://img.shields.io/badge/LIVE-10B981?style=flat-square&labelColor=141414) — `Next.js` · `TypeScript` · `Postgres 17` · `Docker` · `GTFS-RT` · `Telegram`  
+- [**TransMiTracker**](https://github.com/imronet/transmitracker) `LIVE` — `Next.js` · `TypeScript` · `Postgres 17` · `Docker` · `GTFS-RT` · `Telegram`\
   3-plane Bogota transit planner & alert engine ([transmi.ronet.site](https://transmi.ronet.site)) with backward scheduling, EWMA/MAD travel-time calibration, Colombian holiday rules (Law 2578/2026), and a Docker worker on the 7.5W Pentium.
 
-- **[wtHAIL](https://github.com/imronet/wtHAIL)** `BOT` — `TypeScript` · `Node.js` · `discord.js` · `Gemini API` · `Docker`  
+- **[wtHAIL](https://github.com/imronet/wtHAIL)** `BOT` — `TypeScript` · `Node.js` · `discord.js` · `Gemini API` · `Docker`\
   Multi-user Discord bot (*What The Hell Am I Listening To?*) that reads Spotify via Discord Presence and drops AI-filtered artist controversies or stance checks in real time.
 
-- **[im.ronet.site](https://github.com/imronet/imronet.github.io)** `WEB` — `HTML5` · `CSS3` · `Vanilla JS` · `Cloudflare Workers`  
-  Zero-framework personal site in Mythic Signal 02 with a real-time Web Audio ASCII oscilloscope, interactive terminal, and live Spotify telemetry.
+- **[im.ronet.site](https://github.com/imronet/imronet.github.io)** `WEB` — `HTML5` · `CSS3` · `Vanilla JS` · `Cloudflare Workers`\
+  My personal site brings C.A.R.D.S. and Mythic Signal 02 together. See what’s playing on Spotify, run a preview through the Web Audio oscilloscope, or poke around the terminal.
 
-**`SIDE-QUESTS // TOOLS`**
+<details>
+<summary>Archive / Side Quests</summary>
 
 - **[library-organizer](https://github.com/imronet/library-organizer)** — Deterministic CLI to keep massive local lossless music libraries sorted by year, artist, and release type. `Python`
 - **[emergency-hub-vzla](https://github.com/imronet/emergency-hub-vzla)** — Lightweight static hub centralizing verified emergency contacts and aid campaigns. `HTML` · `CSS`
 
+</details>
+
 ---
 
-### 02 // Signal // Audio
+### 03 // Signal // Audio
 
 Independent electronic music under **Ronet** (`UKG · Raptor House · EDM`). You can run 30s previews directly through the live oscilloscope on **[im.ronet.site](https://im.ronet.site)** or stream the full catalog here:
 
 [![Spotify](https://img.shields.io/badge/SPOTIFY-Ronet-141414?style=flat-square&labelColor=FF5A3A)](https://open.spotify.com/artist/3J7IfSD3quvUy2zjpBi4Oo)
-[![Apple Music](https://img.shields.io/badge/APPLE_MUSIC-Ronet-141414?style=flat-square&labelColor=262626)](https://music.apple.com/co/artist/ronet/1081257529)
-[![SoundCloud](https://img.shields.io/badge/SOUNDCLOUD-imronet-141414?style=flat-square&labelColor=262626)](https://soundcloud.com/imronet)
-[![YouTube](https://img.shields.io/badge/YOUTUBE-@soyronet-141414?style=flat-square&labelColor=262626)](https://www.youtube.com/@soyronet)
+[![Apple Music](https://img.shields.io/badge/APPLE_MUSIC-Ronet-141414?style=flat-square&labelColor=FF5A3A)](https://music.apple.com/co/artist/ronet/1081257529)
+[![SoundCloud](https://img.shields.io/badge/SOUNDCLOUD-imronet-141414?style=flat-square&labelColor=FF5A3A)](https://soundcloud.com/imronet)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-@soyronet-141414?style=flat-square&labelColor=FF5A3A)](https://www.youtube.com/@soyronet)
 
 ---
 
-### 03 // Toolbox
-
-<div align="center">
+<details>
+<summary>Full Toolbox</summary>
 
 **Languages & Data**
 
@@ -81,7 +76,6 @@ Independent electronic music under **Ronet** (`UKG · Raptor House · EDM`). You
 ![Python](https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=3776AB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_17-141414?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![Bash](https://img.shields.io/badge/Bash-141414?style=flat-square&logo=gnubash&logoColor=EDE9DD)
-![Rust](https://img.shields.io/badge/Rust_(learning)-141414?style=flat-square&logo=rust&logoColor=FF5A3A)
 
 **Web, Edge & Homelab**
 
@@ -102,20 +96,25 @@ Independent electronic music under **Ronet** (`UKG · Raptor House · EDM`). You
 ![Ableton Live](https://img.shields.io/badge/Ableton_Live-141414?style=flat-square&logo=abletonlive&logoColor=EDE9DD)
 ![Linux](https://img.shields.io/badge/Debian_WSL-141414?style=flat-square&logo=debian&logoColor=A81D33)
 
-</div>
+</details>
 
 ---
 
 ### 04 // Directory
 
-| Channel | Links |
-| :--- | :--- |
-| **Web & Code** | [![Portfolio](https://img.shields.io/badge/WEB-im.ronet.site-141414?style=flat-square&labelColor=FF5A3A)](https://im.ronet.site) [![GitHub](https://img.shields.io/badge/GITHUB-imronet-141414?style=flat-square&labelColor=262626)](https://github.com/imronet) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fronet-141414?style=flat-square&labelColor=262626)](https://www.linkedin.com/in/ronet/) |
-| **Audio** | [![Spotify](https://img.shields.io/badge/SPOTIFY-Ronet-141414?style=flat-square&labelColor=262626)](https://open.spotify.com/artist/3J7IfSD3quvUy2zjpBi4Oo) [![Apple Music](https://img.shields.io/badge/APPLE_MUSIC-Ronet-141414?style=flat-square&labelColor=262626)](https://music.apple.com/co/artist/ronet/1081257529) [![SoundCloud](https://img.shields.io/badge/SOUNDCLOUD-imronet-141414?style=flat-square&labelColor=262626)](https://soundcloud.com/imronet) |
-| **Social & Live** | [![Instagram](https://img.shields.io/badge/INSTAGRAM-@im.ronet-141414?style=flat-square&labelColor=262626)](https://www.instagram.com/im.ronet) [![YouTube](https://img.shields.io/badge/YOUTUBE-@soyronet-141414?style=flat-square&labelColor=262626)](https://www.youtube.com/@soyronet) [![Twitch](https://img.shields.io/badge/TWITCH-soyronet-141414?style=flat-square&labelColor=262626)](https://www.twitch.tv/soyronet) [![Kick](https://img.shields.io/badge/KICK-ronet-141414?style=flat-square&labelColor=262626)](https://kick.com/ronet) |
+**Web & Code**
+
+[![Portfolio](https://img.shields.io/badge/WEB-im.ronet.site-141414?style=flat-square&labelColor=FF5A3A)](https://im.ronet.site) [![GitHub](https://img.shields.io/badge/GITHUB-imronet-141414?style=flat-square&labelColor=FF5A3A)](https://github.com/imronet) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fronet-141414?style=flat-square&labelColor=FF5A3A)](https://www.linkedin.com/in/ronet/)
+
+**Audio**
+
+[![Spotify](https://img.shields.io/badge/SPOTIFY-Ronet-141414?style=flat-square&labelColor=FF5A3A)](https://open.spotify.com/artist/3J7IfSD3quvUy2zjpBi4Oo) [![Apple Music](https://img.shields.io/badge/APPLE_MUSIC-Ronet-141414?style=flat-square&labelColor=FF5A3A)](https://music.apple.com/co/artist/ronet/1081257529) [![SoundCloud](https://img.shields.io/badge/SOUNDCLOUD-imronet-141414?style=flat-square&labelColor=FF5A3A)](https://soundcloud.com/imronet)
+
+**Social & Live**
+
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@im.ronet-141414?style=flat-square&labelColor=FF5A3A)](https://www.instagram.com/im.ronet) [![YouTube](https://img.shields.io/badge/YOUTUBE-@soyronet-141414?style=flat-square&labelColor=FF5A3A)](https://www.youtube.com/@soyronet) [![Twitch](https://img.shields.io/badge/TWITCH-soyronet-141414?style=flat-square&labelColor=FF5A3A)](https://www.twitch.tv/soyronet) [![Kick](https://img.shields.io/badge/KICK-ronet-141414?style=flat-square&labelColor=FF5A3A)](https://kick.com/ronet)
+
 
 ---
 
-<div align="center">
-<sub><code>SIGNAL // END</code> · <code>im.ronet.site</code> · open the console over there if you like hidden commands.</sub>
-</div>
+`SIGNAL // END` · Try opening the console on [im.ronet.site](https://im.ronet.site) if you like hidden commands.
