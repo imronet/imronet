@@ -73,6 +73,16 @@ Independent electronic music under **Ronet** (`UKG · Raptor House · EDM`). You
 [![SoundCloud](https://img.shields.io/badge/SOUNDCLOUD-imronet-141414?style=flat-square&labelColor=FF5A3A)](https://soundcloud.com/imronet)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-@soyronet-141414?style=flat-square&labelColor=FF5A3A)](https://www.youtube.com/@soyronet)
 
+<p align="center">
+  <a href="https://open.spotify.com/artist/3J7IfSD3quvUy2zjpBi4Oo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://signal.ronet.site/now-playing.svg?theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://signal.ronet.site/now-playing.svg?theme=light">
+      <img src="https://signal.ronet.site/now-playing.svg?theme=dark" alt="Spotify Now Playing telemetry" width="840">
+    </picture>
+  </a>
+</p>
+
 ---
 
 <details>
