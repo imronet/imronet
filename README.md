@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-light.svg" width="75%" alt="RONET — VE to Bogota, UTC-05:00. Intelligence where needed. Code everywhere else.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-light.svg" width="75%" alt="RONET — VE to Bogota, UTC-05:00. Intelligence where needed. Code everywhere else.">
+  </picture>
+</p>
 
 [![Portfolio](https://img.shields.io/badge/LIVE_SIGNAL-im.ronet.site-141414?style=flat-square&labelColor=FF5A3A)](https://im.ronet.site)
 [![CERBERONI](https://img.shields.io/badge/FLAGSHIP-cerberoni--oss-141414?style=flat-square&labelColor=FF5A3A)](https://github.com/imronet/cerberoni-oss)
@@ -12,21 +14,24 @@ Hey! I'm **Ronet** — QA Tester II @ **Electronic Arts**, self-hosted homelab t
 
 When I'm not hunting bugs or pushing a 7.5W Pentium laptop way past its comfort zone, I'm producing UKG / Raptor House / EDM tracks, obsessing over lossless audio, hanging out with cats, or firing up my all-time comfort games. If you want the full interactive version — live Spotify telemetry, a Web Audio ASCII oscilloscope, and an off-the-record shell — head over to **[im.ronet.site](https://im.ronet.site)**.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg">
-  <img src="./assets/dossier-light.svg" width="75%" alt="Subject file — @imronet, 28, he/him, ENTP-T. NFS Most Wanted, SimCity, The Sims 3, Skrillex, 24-bit audio and cats.">
-</picture>
-
+<p align="center">
+  <picture align="center">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg" align="center">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg" align="center">
+    <img src="./assets/dossier-light.svg" width="45%" alt="Subject file — @imronet, 28, he/him, ENTP-T. NFS Most Wanted, SimCity, The Sims 3, Skrillex, 24-bit audio and cats." align="center">
+  </picture>
+</p>
 ---
 
 ### 01 // GitHub Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats-light.svg" width="100%" alt="Public repositories, total stars and top primary languages across my own non-fork repositories">
-</picture>
+<p align="center">
+  <picture align="center">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" align="center">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" align="center">
+    <img src="./assets/stats-light.svg" width="45%" alt="Public repositories, total stars and top primary languages across my own non-fork repositories">
+  </picture>
+</p>
 
 ### 02 // Stuff I've Been Building
 
