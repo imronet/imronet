@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="RONET — VE to Bogota, UTC-05:00. Intelligence where needed. Code everywhere else.">
+  <img src="./assets/banner-light.svg" width="75%" alt="RONET — VE to Bogota, UTC-05:00. Intelligence where needed. Code everywhere else.">
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/LIVE_SIGNAL-im.ronet.site-141414?style=flat-square&labelColor=FF5A3A)](https://im.ronet.site)
@@ -15,7 +15,7 @@ When I'm not hunting bugs or pushing a 7.5W Pentium laptop way past its comfort 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg">
-  <img src="./assets/dossier-light.svg" width="100%" alt="Subject file — @imronet, 28, he/him, ENTP-T. NFS Most Wanted, SimCity, The Sims 3, Skrillex, 24-bit audio and cats.">
+  <img src="./assets/dossier-light.svg" width="75%" alt="Subject file — @imronet, 28, he/him, ENTP-T. NFS Most Wanted, SimCity, The Sims 3, Skrillex, 24-bit audio and cats.">
 </picture>
 
 ---
