@@ -13,11 +13,11 @@
   <text x="28" y="146" font-size="16">JavaScript</text>
   <path stroke="#FF5A3A" stroke-width="8" d="M236 141h260"/>
   <text x="812" y="146" text-anchor="end" font-size="16">2</text>
-  <text x="28" y="174" font-size="16">Python</text>
-  <path stroke="#FF5A3A" stroke-width="8" d="M236 169h260"/>
-  <text x="812" y="174" text-anchor="end" font-size="16">2</text>
-  <text x="28" y="202" font-size="16">HTML</text>
+  <text x="28" y="174" font-size="16">HTML</text>
+  <path stroke="#FF5A3A" stroke-width="8" d="M236 169h130"/>
+  <text x="812" y="174" text-anchor="end" font-size="16">1</text>
+  <text x="28" y="202" font-size="16">Python</text>
   <path stroke="#FF5A3A" stroke-width="8" d="M236 197h130"/>
   <text x="812" y="202" text-anchor="end" font-size="16">1</text>
-  <text x="28" y="248" font-size="13" fill="#8E8C84">UPDATED // 2026-12-25 13:44 UTC</text>
+  <text x="28" y="248" font-size="13" fill="#8E8C84">UPDATED // 2026-12-26 12:59 UTC</text>
 </svg>
